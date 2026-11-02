@@ -50,13 +50,23 @@ GetNextWeekdate(targetDay) {
 ; ----- Today Hotstrings -----
 ; ----------------------------
 
-:*:to'day::{
+:*:\today::{
 	Send(FormatTime(, "dddd (MM/dd)"))
 	}
 
-:*:to/day::{
+:*:\date::{
 	Send(FormatTime(, "MM/dd/yy"))
 	}
+	
+:*:\yesterday::{
+    dt := DateAdd(A_Now, -1, "Days")
+    Send(FormatTime(dt, "dddd (MM/dd)"))
+}
+
+:*:\tomorrow::{
+    dt := DateAdd(A_Now, 1, "Days")
+    Send(FormatTime(dt, "dddd (MM/dd)"))
+}
 
 ; ----------------------------
 ; --- Last Week Hotstrings ---

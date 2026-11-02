@@ -6,7 +6,15 @@
 ; --------------------------------------------------------
 
 !r::{
-	SendText "$resume"
+	SendText "$megaresume"
+	Sleep 50
+	SendInput "{Space}"
+	Sleep 50
+	SendInput "^v"
+	}
+	
+!a::{
+	SendText "$apply"
 	Sleep 50
 	SendInput "{Space}"
 	Sleep 50
@@ -17,9 +25,9 @@
 ; ----------------------------------- CREDENTIALS --------
 ; --------------------------------------------------------
 
-:*:e'mail::saxonhoney@gmail.com
+:*:\email::saxonhoney@gmail.com
 :*:rochemail::honey@contractors.roche.com
 :*:@@::saxonhoney@gmail.com
-:*:l'ink::linkedin.com/in/s-honey/
-:*:g'it::github.com/xqqe
-
+:*:\linkedin::linkedin.com/in/s-honey/
+:*:\github::github.com/xqqe
+:*:\phone::520-390-4065
