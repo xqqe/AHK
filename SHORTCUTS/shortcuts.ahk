@@ -117,12 +117,12 @@ Send '{Left}'
     KeyWait("Shift")
 
     ; Insert opening parenthesis.
-    SendText("'")
+    SendText('"')
 
     ; Paste clipboard contents.
     Send("^v")
 	Sleep 50
 
     ; Insert closing parenthesis.
-    SendText("'")
+    SendText('"')
 }
