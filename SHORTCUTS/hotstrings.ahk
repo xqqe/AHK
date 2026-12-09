@@ -6,7 +6,7 @@
 ; --------------------------------------------------------
 
 !r::{
-	SendText "$megaresume"
+	SendText "/uber-resume "
 	Sleep 50
 	SendInput "{Space}"
 	Sleep 50
@@ -28,6 +28,7 @@
 :*:\email::saxonhoney@gmail.com
 :*:rochemail::honey@contractors.roche.com
 :*:@@::saxonhoney@gmail.com
+:*:@!::srrakai@gmail.com
 :*:\linkedin::linkedin.com/in/s-honey/
 :*:\github::github.com/xqqe
 :*:\phone::520-390-4065
